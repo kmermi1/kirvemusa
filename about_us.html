@@ -43,7 +43,14 @@
 			padding: 0 !important;
 		}
 	</style>
-	<link rel='stylesheet' id='wp-block-library-css'
+	<link rel='stylesheet' id='wp-block-library-css'	<!-- Mobile fixes: footer clear of back-to-top button, full-width quote button -->
+	<style>
+		@media (max-width:767px){
+			#colophon{padding-bottom:90px !important;}
+			.kirvem-quote-btn{display:block !important;width:100%;box-sizing:border-box;text-align:center;}
+		}
+	</style>
+
 		href='wp-includes/css/dist/block-library/style.min9704.css?ver=6.7.1' media='all' />
 	<style id='classic-theme-styles-inline-css'>
 		/*! This file is auto-generated */
